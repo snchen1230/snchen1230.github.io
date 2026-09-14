@@ -81,7 +81,7 @@ title: Sining Chen
       <li>
         <time datetime="2026-09">Sep 2026</time>
         <span>
-          Will give a workshop on EO foundation models at the
+          Gave a lecture on EO foundation models at the
           {% include newtab.html
              url="https://iadf-school.org/"
              text="GRSS IADF School"
@@ -514,6 +514,13 @@ title: Sining Chen
              url="https://iadf-school.org/"
              text="<strong>GRSS IADF School</strong>"
           %}.
+        </p>
+
+        <p class="card-links">
+          {% include newtab.html
+             url="https://github.com/snchen1230/FM4EO_IADF26"
+             text="Lecture Material"
+          %}
         </p>
 
       </article>
