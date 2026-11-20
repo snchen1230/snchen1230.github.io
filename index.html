@@ -79,6 +79,19 @@ title: Sining Chen
     <ul class="news-list">
 
       <li>
+        <time datetime="2026-11">Nov 2026</time>
+        <span>
+
+          <a href="https://www.sciencedirect.com/science/article/pii/S0924271626004922" target="_blank" rel="noopener noreferrer">
+            <em>
+              TSE-Net: Semi-supervised monocular height estimation from single remote sensing images
+            </em>
+          </a>
+          was published in ISPRS Journal of Photogrammetry and Remote Sensing.
+        </span>
+      </li>
+
+      <li>
         <time datetime="2026-09">Sep 2026</time>
         <span>
           Gave a lecture on EO foundation models at the
@@ -99,22 +112,6 @@ title: Sining Chen
              text="Ph.D. dissertation"
           %}
           at the Technical University of Munich.
-        </span>
-      </li>
-
-      <li>
-        <time datetime="2026-04">Apr 2026</time>
-        <span>
-          {% capture weak_title %}
-            <em>
-              Enhancing Monocular Building Height Estimation via Weak Supervision From Imperfect Labels
-            </em>
-          {% endcapture %}
-          {% include newtab.html
-             url="https://ieeexplore.ieee.org/document/11498687"
-             text=weak_title
-          %}
-          was published in IEEE JSTARS.
         </span>
       </li>
 
@@ -184,7 +181,7 @@ title: Sining Chen
 
           {% include newtab.html
              url="https://github.com/zhu-xlab/GlobalBuildingAtlas"
-             text="Code & Dataset"
+             text="Code &amp; Dataset"
           %}
 
           {% include newtab.html
@@ -203,57 +200,54 @@ title: Sining Chen
 
 
 
-      <!-- Weak Supervision -->
+      <!-- TSE-Net -->
 
       <article class="work-card">
 
         <p class="card-kicker">
-          Learning with imperfect supervision
+          Learning from limited annotations
         </p>
 
         <h3>
-          Weakly Supervised Building Height Estimation
+          TSE-Net: Semi-Supervised Monocular Height Estimation
         </h3>
 
         <p class="card-subtitle">
-          Learning robust height-estimation models from incomplete, noisy,
-          and out-of-domain labels.
+          Learning accurate height-estimation models from single remote sensing
+          images by leveraging large amounts of unlabeled data.
         </p>
 
         <p>
-          This work reduces the dependence of monocular height-estimation models
-          on expensive high-quality 3D annotations by exploiting imperfect
-          supervision from heterogeneous data sources.
+          TSE-Net is a semi-supervised learning framework designed to reduce
+          the dependence of monocular height estimation on expensive 3D annotations.
         </p>
 
         <ul>
           <li>
-            Developed an ensemble-based weak-supervision framework that can be
-            combined with different monocular height-estimation networks.
+            Developed a Teacher-Student-Exam framework that exploits unlabeled
+            imagery through reliable pseudo-label generation and temporal
+            ensembling.
           </li>
 
           <li>
-            Addressed label noise, geographic domain shifts, and long-tailed
-            height distributions through robust training objectives.
+            Introduced Hierarchical Bi-Cut and Plackett-Luce-based confidence
+            calibration to address long-tailed height distributions and improve
+            pseudo-label selection.
           </li>
         </ul>
 
         <div class="tag-list" aria-label="Topics">
-          <span>Weak supervision</span>
-          <span>Domain generalization</span>
+          <span>Semi-supervised learning</span>
+          <span>Monocular height estimation</span>
         </div>
 
         <p class="card-links">
 
-          {% include newtab.html
-             url="https://ieeexplore.ieee.org/abstract/document/11498687/"
-             text="Paper"
-          %}
+          <a href="https://doi.org/10.1016/j.isprsjprs.2026.09.045"
+            target="_blank" rel="noopener noreferrer">Paper</a>
 
-          {% include newtab.html
-             url="https://github.com/zhu-xlab/weakim2h"
-             text="Code"
-          %}
+          <a href="https://github.com/zhu-xlab/tse-net"
+            target="_blank" rel="noopener noreferrer">Code</a>
 
         </p>
 
@@ -394,10 +388,7 @@ title: Sining Chen
        EXPERIENCE & EDUCATION
        ========================================================= -->
 
-  <section
-    class="home-section experience-strip"
-    aria-labelledby="experience-title"
-  >
+  <section class="home-section experience-strip" aria-labelledby="experience-title">
 
     <div class="section-header">
       <h2 id="experience-title">
